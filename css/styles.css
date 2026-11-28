@@ -72,7 +72,7 @@ main {
 
 .projects {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 50px;
 }
 
@@ -103,8 +103,34 @@ main {
 
 .project img.screenshot {
     width: 100%;
-    height: 300px;
     border-radius: 10px;
+}
+
+footer {
+    margin-top: 30px;
+    background-color: #1fb8f7;
+    padding: 40px 80px;
+    color: rgb(249, 240, 240);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-text {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact > span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.footer-image img {
+    width: 300px;
 }
 
 
@@ -129,4 +155,12 @@ main {
         padding-right: 40px;
     }
 
+    footer {
+        padding: 20px;
+    }
+
+    .footer-image img {
+        width: 100%;
+        transform: scaleX(1.1);
+    }
 }
